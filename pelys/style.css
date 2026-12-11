@@ -1,0 +1,206 @@
+body{
+    background-color: #222;
+    margin:0%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+
+}
+header{
+    background-color: aliceblue;
+    padding: 20px;
+}
+.cap{
+    background-color: black;
+    height: 300px;
+    margin:auto;
+    
+}
+.logo{
+    background-image: url(../img/logo.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 40px;
+    width: 40px;
+}
+
+.dreta{
+     color: white;
+    margin-left: 300px;
+    font-size: 18px;
+    width: 50px;
+    float: left;
+}
+
+.dreta2{
+     color: white;
+    margin-left: 300px;
+    font-size: 18px;
+    float: left;
+}
+.dreta3{
+     color: white;
+    margin-left: 300px;
+    font-size: 18px;
+}
+.extres{
+     color: white;
+     margin-left: 1800px;
+    font-size: 15px;
+    margin-top: -20px;
+    position: relative;
+    top: -60px;
+}
+
+.cos{
+    background-color: #222;
+    height: 1000px;
+    margin:auto;
+}
+
+
+.pelicules{
+    height: 624px;
+    width: 536px;
+    margin: 17px;
+    float: left;
+    
+}
+
+
+.imatge{
+    height: 400px;
+    width: 300px;
+    background-size: contain;
+    float:left;
+}
+
+.info{
+    height: 58px;
+    width: 506px;
+    
+}
+
+.e01 .imatge{
+    background-image: url(../img/1982Koyaanisqatsi.jpg);
+}
+
+.e02 .imatge{
+    background-image: url(../img/2004YTuQueSabes.jpg)
+}
+
+.e03 .imatge{
+    background-image: url(../img/2005Earthlings.jpg);
+}
+
+.e04 .imatge{
+    background-image: url(../img/2007Helvetica.jpg);
+}
+
+.e05 .imatge{
+    background-image: url(../img/2007Sicko.jpg);
+}
+
+.e06 .imatge{
+    background-image: url(../img/2008Zeitgeist2.jpg);
+}
+.e07 .imatge{
+    background-image: url(../img/2009ArtAndCopy.jpg);
+}
+.e08 .imatge{
+    background-image: url(../img/2009Home.jpg);
+}
+.e09 .imatge{
+    background-image: url(../img/2010ComprarTirarComprar.jpg);
+}
+
+.autor{
+    width: 46px;
+    height: 46px;
+    background-image: url(../img/stories/04sanae.jpg);
+    border-radius: 50%;
+    background-size: 90%;
+    float: left;
+
+}
+
+.esquerra{
+    height: 58px;
+    width: 50%;
+    float:left;
+}
+.dreta{
+    height: 58px;
+    width: 50%;
+
+    float: left;
+}
+.nomautor{
+    margin: 0px 0px 0px 56px;
+    font-weight: bold;
+    height: 28px;
+}
+
+.horapuli{
+     margin: 20px 20px 20px 56px;
+    height: 10px;
+    color:#aaa;
+}
+
+.hamburguesa{
+    
+    width: 18px;
+    height: 28px;
+    float: right;
+    text-align: center;
+    line-height: 18px;
+}
+.likes{
+    
+     width: 18px;
+    height: 18px;
+    float: right;
+    background-image: url(../img/Captura\ de\ pantalla\ 2026-10-28\ a\ las\ 19.39.55.png);
+    background-size: cover;
+    background-position: 20px;
+
+
+}
+.hits{
+
+    width: 100px;
+    height: 18px;
+    float: right;
+    text-align: right;
+    margin: 0px 5px 0px 0px;
+    line-height: 28px;
+}
+
+.e02 .autor{
+    background-image: url(../img/stories/02cristina.jpg);
+    background-size: cover;
+}
+
+.e03 .autor{
+    background-image: url(../img/stories/19paula.jpg);
+}
+
+.e04 .autor{
+    background-image: url(../img/stories/18noa.jpg);
+}
+
+.e05 .autor{
+    background-image: url(../img/stories/12mariam.jpg);
+}
+.e06 .autor{
+    background-image: url(../img/stories/08max.jpg);
+}
+.e07 .autor{
+    background-image: url(../img/stories/11alicia.jpg);
+}
+
+
+
+
+
+
+

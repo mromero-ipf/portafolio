@@ -1,0 +1,93 @@
+body{
+    background-image:url(../img/textura-mosaico-colores-azul-naranja_1079150-209519.jpg);
+    text-align: center;
+    font-family: "Libre Caslon Condensed", serif;
+}
+.cap, .cos, .peu{
+    width: 960px;
+    margin: auto;
+}
+h1 h2 .menu{
+    padding: 10px 20px 0 20px;
+    width: 960px;
+    margin: auto;
+}
+h1{
+    background:rgb(47, 137, 179);
+    margin:auto;
+    text-align: center;
+    font-size: 50px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    padding: 10px;
+}
+h2{
+    background: rgb(47, 137, 179);
+    margin:auto;
+    text-align: center;
+    font-size: 25px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+    padding: 10px;
+}
+menu{
+    background: pink;
+    font-size: 16px;
+    text-align: center;
+    padding: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+
+}
+.menu{
+    font-size:16px;
+
+}
+nav{
+    background: rgb(47, 137, 179);
+    height: 400px;
+    width: 25%;
+    float:left;
+}
+main{
+    background:rgb(226, 178, 18);
+    height: 800px;
+    width: 50%;
+    float:left;
+    overflow-y:scroll;
+
+    }
+
+aside{
+    background: rgb(47, 137, 179);
+    height: 400px;
+    width:25%;
+    float:left;
+}
+.cos{
+    background: yellow;
+}
+img{
+    width: 100%;
+    height: 360px;
+    background: grey;
+}
+
+h3{
+    font-size:24px;
+    font-weight: 700px;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    text-align:justify;
+    line-height: 100%;
+}
+article{
+    margin-bottom:48px;
+}
+li{
+    list-style-type: none;
+    padding:15px;
+    background: white;
+}
+a{
+    margin:10px auto;
+    text-decoration:none;
+}
